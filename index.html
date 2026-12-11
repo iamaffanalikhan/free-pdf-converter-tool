@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free PDF Converter Tool – Convert PDF, Word, Excel, JPG, PNG Online Free</title>
+<meta name="claude:search" content="A free online file converter website called Free PDF Converter Tool. Visitors pick a tool such as JPG to PDF, PDF to Word, Merge PDF or Excel to CSV, drop files in, and download the converted result, all processed inside the browser. Red and white tool-grid layout similar to popular PDF utility sites.">
+<meta name="description" content="Free PDF Converter Tool: convert PDF to Word, JPG, PNG and text; Word, Excel, images and HTML to PDF; merge, split, rotate and compress PDF. 100% free, no signup, files never leave your device.">
+<meta name="keywords" content="pdf converter, free pdf converter, jpg to pdf, pdf to word, pdf to jpg, merge pdf, split pdf, compress pdf, word to pdf, excel to pdf, png to jpg, csv to excel">
+<meta property="og:title" content="Free PDF Converter Tool – every file conversion, free">
+<meta property="og:description" content="Convert, merge, split and compress PDFs and images free. No signup. Files stay on your device.">
+<meta property="og:type" content="website">
+<meta name="robots" content="index,follow">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Free PDF Converter Tool","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+
+<!-- ============ ADS TRACKING (fill in before running ads) ============
+1) GOOGLE TAG: replace G-XXXXXXXXXX / AW-XXXXXXXXX with your IDs, then remove the comment markers.
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');gtag('config','AW-XXXXXXXXX');</script>
+
+2) META PIXEL: replace YOUR_PIXEL_ID, then remove the comment markers.
+<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','YOUR_PIXEL_ID');fbq('track','PageView');</script>
+
+Every successful conversion fires the event "file_converted" (with the tool name) to both,
+so you can mark it as a conversion in Google Ads and Meta Events Manager.
+==================================================================== -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quick, friendly utility — a toolbox you trust in one glance
+   IDEA: a wall of labelled file "tickets", each one a conversion route
+   PICTURE: the tool grid itself, under a bold red hero with live search
+   COLOUR/TYPE: signal red #d8281e dominant, ink #16171a, white; Figtree 800/600/400
+   LAYOUT: red hero band -> tool grid -> workspace -> why -> FAQ -> legal -> footer */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121316);--ink:light-dark(#16171a,#eceef2);--mute:light-dark(#5d6170,#a2a7b4);--card:light-dark(#fff,#1b1d22);--line:light-dark(#e4e5ea,#2c2f36);--soft:light-dark(#f6f6f8,#18191d);--red:#d8281e;--red2:light-dark(#b81d14,#ff6a5f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--red2)}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}.wrap{max-width:1240px;margin:0 auto}
+button,input,select{font:inherit;font-size:16px}
+:focus-visible{outline:3px solid #ffb300;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--red);color:#fff}
+nav .wrap{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:10px max(5vw,16px)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:#fff;text-decoration:none;margin-right:auto}
+nav a.l{color:#fff;text-decoration:none;font-weight:600;font-size:15px;opacity:.92}
+nav a.l:hover{opacity:1;text-decoration:underline}
+.hero{background:var(--red);color:#fff;padding-top:clamp(24px,4vw,56px);padding-bottom:clamp(56px,7vw,96px)}
+.hero h1{font-size:clamp(32px,5vw,52px);font-weight:800;max-width:16ch}
+.hero p{font-size:17px;max-width:60ch;margin:14px 0 22px;opacity:.95}
+.srch{display:flex;max-width:560px;background:#fff;border-radius:12px;padding:4px 4px 4px 16px;align-items:center;gap:8px}
+.srch input{flex:1;border:0;outline:0;min-height:44px;color:#16171a;background:transparent}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;font-size:14px;font-weight:600}
+.pills span{background:rgba(255,255,255,.16);padding:6px 12px;border-radius:99px}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="#"><svg width="30" height="34" viewBox="0 0 30 34" aria-hidden="true"><path d="M3 2h16l8 8v22H3z" fill="#fff"/><path d="M19 2v8h8" fill="#ffd2cf"/><text x="15" y="26" text-anchor="middle" font-size="8" font-weight="800" fill="#d8281e" font-family="Figtree,sans-serif">PDF</text></svg>Free PDF Converter Tool</a>
+  <a class="l" href="#tools">All tools</a><a class="l" href="#faq">FAQ</a><a class="l" href="#privacy">Privacy</a><a class="l" href="#contact">Contact</a>
+</div></nav>
+<header class="hero band"><div class="wrap">
+  <h1>Every file conversion you need. Free.</h1>
+  <p>Convert PDF, Word, Excel, JPG, PNG, WEBP, CSV and more. Merge, split, rotate and compress PDFs. No signup, no watermark, and your files never leave your device.</p>
+  <label class="srch"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7" fill="none" stroke="#888" stroke-width="2.5"/><path d="m15 15 6 6" stroke="#888" stroke-width="2.5" stroke-linecap="round"/></svg><input id="q" type="search" placeholder="Search a tool, e.g. “jpg to pdf”" aria-label="Search tools"></label>
+  <div class="pills"><span>100% free</span><span>No upload to servers</span><span>Works on phone and PC</span><span>No account needed</span></div>
+</div></header>
+
+<style>
+.tools{margin-top:-52px;padding-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px}
+.tc{display:flex;gap:14px;align-items:flex-start;text-align:left;background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:14px;padding:16px;cursor:pointer;box-shadow:0 6px 20px rgba(20,20,30,.07);transition:transform .15s,box-shadow .15s;min-height:96px}
+.tc:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(20,20,30,.13)}
+.tc b{display:block;font-size:17px;font-weight:800}.tc small{color:var(--mute);font-size:14px;line-height:1.4;display:block;margin-top:2px}
+.ic{flex:none;width:46px;height:52px;border-radius:6px 14px 6px 6px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;line-height:1.1;text-align:center;box-shadow:inset -6px -6px 0 rgba(0,0,0,.12)}
+.empty{color:var(--mute);padding:24px 0}
+</style>
+<section class="band tools" id="tools"><div class="wrap">
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="none" hidden>No tool matches that search. Try “pdf”, “image” or “excel”.</p>
+</div></section>
+
+<style>
+#work{background:var(--soft);border-block:1px solid var(--line);scroll-margin-top:56px}
+.wk{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:start}
+@media(max-width:820px){.wk{grid-template-columns:minmax(0,1fr)}}
+.wk h2{font-size:clamp(28px,3.4vw,40px);font-weight:800}
+.wk .sub{color:var(--mute);margin:6px 0 18px}
+.drop{border:2.5px dashed var(--red);border-radius:16px;background:var(--card);padding:36px 20px;text-align:center;cursor:pointer}
+.drop.on{background:light-dark(#fff1f0,#2a1716)}
+.btn{background:var(--red);color:#fff;border:0;border-radius:10px;padding:12px 22px;font-weight:800;min-height:46px;cursor:pointer}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.ghost{background:transparent;color:var(--red2);border:2px solid currentColor}
+.files{list-style:none;padding:0;margin:14px 0 0}
+.files li{display:flex;gap:8px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;margin-bottom:6px}
+.files li span{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.files li em{color:var(--mute);font-style:normal;font-size:14px;white-space:nowrap}
+.mini{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;min-width:36px;min-height:36px;cursor:pointer}
+.side{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.side label{display:block;font-weight:600;font-size:14px;margin-bottom:12px}
+.side select,.side input{display:block;width:100%;margin-top:6px;min-height:44px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--bg);color:var(--ink)}
+.st{min-height:24px;margin:14px 0 0;font-weight:600}.st.err{color:var(--red2)}
+.res{list-style:none;padding:0;margin:12px 0 0}
+.res li{display:flex;gap:10px;align-items:center;justify-content:space-between;border-top:1px solid var(--line);padding:10px 0}
+.res a{background:#1a8a4a;color:#fff;text-decoration:none;font-weight:800;padding:8px 14px;border-radius:8px;white-space:nowrap}
+.note{font-size:14px;color:var(--mute);margin-top:14px}
+</style>
+<section class="band" id="work" hidden><div class="wrap wk">
+  <div>
+    <h2 id="wt">Tool</h2><p class="sub" id="wd"></p>
+    <div class="drop" id="drop" role="button" tabindex="0">
+      <svg width="54" height="54" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0-5 5m5-5 5 5" stroke="#d8281e" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v4a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-4" stroke="#d8281e" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg>
+      <p style="margin:8px 0 12px;font-weight:600">Drop files here or</p>
+      <span class="btn">Choose files</span>
+      <p class="note" id="acc"></p>
+      <input type="file" id="fi" hidden>
+    </div>
+    <ul class="files" id="fl"></ul>
+  </div>
+  <div class="side">
+    <div id="opts"></div>
+    <button class="btn" id="go" style="width:100%" disabled>Convert</button>
+    <p class="st" id="st" aria-live="polite"></p>
+    <ul class="res" id="res"></ul>
+    <button class="btn ghost" id="zip" style="width:100%;margin-top:8px" hidden>Download all (.zip)</button>
+    <p class="note" id="tn"></p>
+  </div>
+</div></section>
+
+<style>
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px}
+.why h3{font-size:20px;font-weight:800;margin-bottom:6px}.why p{margin:0;color:var(--mute)}
+.why svg{margin-bottom:10px}
+h2.sec{font-size:clamp(28px,3.4vw,40px);font-weight:800;margin-bottom:24px}
+</style>
+<section class="band"><div class="wrap">
+  <h2 class="sec">Why people use Free PDF Converter Tool</h2>
+  <div class="why">
+    <div><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2" fill="#d8281e"/><path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="#d8281e" stroke-width="2" fill="none"/></svg><h3>Private by design</h3><p>Conversions run inside your browser. Your documents are never uploaded to any server.</p></div>
+    <div><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z" fill="#d8281e"/></svg><h3>Fast</h3><p>No waiting in an upload queue. Most files convert in seconds, even on a phone.</p></div>
+    <div><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="#d8281e"/><path d="m8 12 3 3 5-6" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg><h3>Free, no limits</h3><p>No signup, no watermark, no daily cap. Convert as many files as you like.</p></div>
+    <div><svg width="40" height="40" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" fill="#d8281e"/><rect x="9" y="18" width="6" height="2" fill="#d8281e"/></svg><h3>Any device</h3><p>Works in Chrome, Safari, Edge and Firefox on Windows, Mac, Android and iPhone.</p></div>
+  </div>
+</div></section>
+
+<style>
+#faq{background:var(--soft)}
+details{border-bottom:1px solid var(--line);padding:14px 0;max-width:820px}
+summary{font-weight:800;font-size:18px;cursor:pointer}
+details p{color:var(--mute);margin:8px 0 0;max-width:70ch}
+</style>
+<section class="band" id="faq"><div class="wrap">
+  <h2 class="sec">Frequently asked questions</h2>
+  <details><summary>Is Free PDF Converter Tool really free?</summary><p>Yes. Every tool is free to use with no account, no watermark and no limit on the number of files.</p></details>
+  <details><summary>Are my files safe?</summary><p>Your files are processed by your own browser and are not uploaded to us or anyone else. When you close the page, they are gone.</p></details>
+  <details><summary>Which formats are supported?</summary><p>PDF, DOCX (Word), XLSX, XLS, ODS, CSV, JSON, TXT, HTML, JPG, PNG, WEBP, GIF and BMP. Old .doc files, PowerPoint and HEIC photos are not supported yet.</p></details>
+  <details><summary>Why is the text in my PDF-to-Word file missing?</summary><p>Scanned PDFs are pictures of pages with no real text inside. Use PDF to JPG instead, or an OCR tool.</p></details>
+  <details><summary>How does PDF compression work?</summary><p>Each page is re-drawn as an optimised image. This shrinks image-heavy PDFs a lot, but text in the compressed file can no longer be selected.</p></details>
+</div></section>
+
+<style>
+.legal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px}
+.legal h2{font-size:24px;font-weight:800;margin-bottom:8px}.legal p{color:var(--mute);margin:0 0 10px;font-size:15px}
+footer{background:#16171a;color:#c9ccd4;font-size:14px}footer a{color:#fff}
+</style>
+<section class="band"><div class="wrap legal">
+  <div id="privacy"><h2>Privacy policy</h2>
+    <p>Files you convert are processed locally in your browser and are never sent to our servers. We do not store, view or share your documents.</p>
+    <p>We use Google Analytics, Google Ads and the Meta Pixel to measure visits and ad performance. These services may set cookies and collect usage data such as pages visited and device type. You can opt out through your browser settings, Google Ads Settings and Facebook ad preferences.</p></div>
+  <div id="terms"><h2>Terms of use</h2>
+    <p>The service is provided free and “as is”, without warranty. You are responsible for the files you convert and for having the right to use them. Do not use the service for unlawful content.</p>
+    <p>Software libraries used: pdf-lib, PDF.js, jsPDF, html2pdf.js, Mammoth, SheetJS and JSZip, under their open-source licences.</p></div>
+  <div id="contact"><h2>Contact</h2>
+    <p>Questions, feedback or a format you would like us to add? Email us at <b>support@yourdomain.com</b>.</p>
+    <p style="font-size:13px">Placeholder address: replace it with your own before going live.</p></div>
+</div></section>
+<footer class="band"><div class="wrap">© <span id="yr"></span> Free PDF Converter Tool · <a href="#privacy">Privacy</a> · <a href="#terms">Terms</a> · <a href="#contact">Contact</a></div></footer>
+
+<script>
+{
+const LIB={pdflib:'https://cdnjs.cloudflare.com/ajax/libs/pdf-lib/1.17.1/pdf-lib.min.js',pdfjs:'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js',jszip:'https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js',mammoth:'https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js',xlsx:'https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js',jspdf:'https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js',html2pdf:'https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js'};
+const loaded={};
+const load=n=>loaded[n]||(loaded[n]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=LIB[n];s.onload=ok;s.onerror=()=>{delete loaded[n];no(new Error('Could not load a converter library. Check your internet connection and try again.'))};document.head.appendChild(s)}));
+async function need(l){for(const n of l)await load(n);if(l.includes('pdfjs'))pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js'}
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const base=n=>n.replace(/\.[^.]+$/,'');
+const safe=n=>n.replace(/[^\w\- ]+/g,'_').trim()||'sheet';
+const size=b=>b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB';
+const pdfBlob=b=>new Blob([b],{type:'application/pdf'});
+const toBlob=(c,t,q)=>new Promise(r=>c.toBlob(r,t,q));
+const loadImg=f=>new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error('Cannot read image '+f.name));i.src=URL.createObjectURL(f)});
+function imgCanvas(img,bg){const c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const x=c.getContext('2d');if(bg){x.fillStyle=bg;x.fillRect(0,0,c.width,c.height)}x.drawImage(img,0,0);return c}
+const pdfDoc=async f=>pdfjsLib.getDocument({data:new Uint8Array(await f.arrayBuffer())}).promise;
+async function render(pg,scale){const vp=pg.getViewport({scale});const c=document.createElement('canvas');c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await pg.render({canvasContext:x,viewport:vp}).promise;return c}
+async function pageLines(pg){const tc=await pg.getTextContent();const L=[];let y0=null,cur='';for(const it of tc.items){const y=Math.round(it.transform[5]);if(y0!==null&&Math.abs(y-y0)>2){L.push(cur);cur=''}cur+=it.str;y0=y;if(it.hasEOL){L.push(cur);cur='';y0=null}}if(cur)L.push(cur);return L}
+async function pdfText(f,st){const d=await pdfDoc(f);const pages=[];for(let i=1;i<=d.numPages;i++){st(`Reading page ${i} of ${d.numPages}`);pages.push(await pageLines(await d.getPage(i)))}if(!pages.flat().join('').trim())throw new Error(f.name+' has no readable text (it is probably a scanned PDF). Try PDF to JPG instead.');return pages}
+function parseRanges(s,n){return s.split(',').map(p=>p.trim()).filter(Boolean).map(p=>{const m=p.match(/^(\d+)\s*(?:-\s*(\d+))?$/);if(!m)throw new Error(`Could not read "${p}". Use a format like 1-3, 5`);const a=+m[1],b=m[2]?+m[2]:a;if(a<1||b>n||a>b)throw new Error(`"${p}" is outside pages 1–${n}`);const idx=[];for(let i=a;i<=b;i++)idx.push(i-1);return{label:p.replace(/\s/g,''),idx}})}
+async function htmlToPdf(html,orient){return html2pdf().set({margin:12,image:{type:'jpeg',quality:.95},html2canvas:{scale:2},jsPDF:{unit:'mm',format:'a4',orientation:orient},pagebreak:{mode:['css','legacy']}}).from(html).outputPdf('blob')}
+const DOCCSS='<style>*{color:#111}table{border-collapse:collapse;margin:6px 0}td,th{border:1px solid #999;padding:3px 6px;font-size:9pt}img{max-width:100%}</style>';
+
+const IMG='.jpg,.jpeg,.png,.webp,.gif,.bmp',PDF='.pdf';
+const TOOLS=[
+{id:'jpg-to-pdf',t:'Image to PDF',d:'Turn JPG, PNG, WEBP or GIF images into one PDF.',a:'IMG',b:'PDF',c:'#d8281e',acc:IMG,multi:1,libs:['pdflib'],opts:[{id:'size',l:'Page size',ch:[['fit','Same as image'],['a4','A4 with margins']]}],
+ async run(F,o,st){const{PDFDocument}=PDFLib;const d=await PDFDocument.create();for(const[i,f]of F.entries()){st(`Adding image ${i+1} of ${F.length}`);const b=await toBlob(imgCanvas(await loadImg(f),'#fff'),'image/jpeg',.92);const j=await d.embedJpg(await b.arrayBuffer());if(o.size==='a4'){const W=595.28,H=841.89,m=28,s=Math.min((W-2*m)/j.width,(H-2*m)/j.height);d.addPage([W,H]).drawImage(j,{x:(W-j.width*s)/2,y:(H-j.height*s)/2,width:j.width*s,height:j.height*s})}else d.addPage([j.width,j.height]).drawImage(j,{x:0,y:0,width:j.width,height:j.height})}return[{name:(F.length>1?'images':base(F[0].name))+'.pdf',blob:pdfBlob(await d.save())}]}},
+{id:'pdf-to-jpg',t:'PDF to JPG / PNG',d:'Save every PDF page as a high-quality image.',a:'PDF',b:'JPG',c:'#e8a10c',acc:PDF,multi:1,libs:['pdfjs'],opts:[{id:'fmt',l:'Image format',ch:[['jpg','JPG'],['png','PNG']]},{id:'scale',l:'Quality',ch:[['2','High (recommended)'],['1.3','Normal'],['3','Very high (large files)']]}],
+ async run(F,o,st){const out=[];for(const f of F){const d=await pdfDoc(f);for(let i=1;i<=d.numPages;i++){st(`${f.name}: page ${i} of ${d.numPages}`);const c=await render(await d.getPage(i),+o.scale);out.push({name:`${base(f.name)}-page-${i}.${o.fmt}`,blob:await toBlob(c,o.fmt==='jpg'?'image/jpeg':'image/png',.92)})}}return out}},
+{id:'pdf-to-word',t:'PDF to Word',d:'Extract the text of a PDF into an editable Word document.',a:'PDF',b:'DOC',c:'#2b5fd9',acc:PDF,multi:1,libs:['pdfjs'],note:'Keeps the text and line breaks. Complex layouts, tables and images are not copied.',
+ async run(F,o,st){const out=[];for(const f of F){const P=await pdfText(f,st);const body=P.map(L=>L.map(l=>`<p>${esc(l)||'&nbsp;'}</p>`).join('')).join('<br clear=all style="page-break-before:always">');const html=`<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word"><head><meta charset="utf-8"><title>${esc(base(f.name))}</title><style>p{margin:0 0 4pt;font-family:Calibri,Arial;font-size:11pt}</style></head><body>${body}</body></html>`;out.push({name:base(f.name)+'.doc',blob:new Blob(['﻿',html],{type:'application/msword'})})}return out}},
+{id:'word-to-pdf',t:'Word to PDF',d:'Convert DOCX documents to PDF, with images and tables.',a:'DOCX',b:'PDF',c:'#2b5fd9',acc:'.docx',multi:1,libs:['mammoth','html2pdf'],note:'Supports .docx. Old .doc files: open and “Save as .docx” first.',
+ async run(F,o,st){const out=[];for(const f of F){st('Converting '+f.name);const r=await mammoth.convertToHtml({arrayBuffer:await f.arrayBuffer()});out.push({name:base(f.name)+'.pdf',blob:await htmlToPdf(`${DOCCSS}<div style="font:11.5pt/1.5 Georgia,serif;width:186mm">${r.value}</div>`,'portrait')})}return out}},
+{id:'merge-pdf',t:'Merge PDF',d:'Combine several PDFs into one file, in the order you choose.',a:'PDF+',b:'PDF',c:'#7b3fd1',acc:PDF,multi:1,min:2,libs:['pdflib'],
+ async run(F,o,st){const{PDFDocument}=PDFLib;const d=await PDFDocument.create();for(const f of F){st('Adding '+f.name);const s=await PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});(await d.copyPages(s,s.getPageIndices())).forEach(p=>d.addPage(p))}return[{name:'merged.pdf',blob:pdfBlob(await d.save())}]}},
+{id:'split-pdf',t:'Split PDF',d:'Extract pages or split a PDF into separate files.',a:'PDF',b:'✂',c:'#7b3fd1',acc:PDF,libs:['pdflib'],opts:[{id:'r',l:'Pages to extract (leave blank to split every page)',ph:'e.g. 1-3, 5, 8-10'}],
+ async run(F,o,st){const{PDFDocument}=PDFLib;const f=F[0];const s=await PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});const n=s.getPageCount();const G=o.r.trim()?parseRanges(o.r,n):s.getPageIndices().map(i=>({label:''+(i+1),idx:[i]}));const out=[];for(const g of G){st('Creating pages '+g.label);const d=await PDFDocument.create();(await d.copyPages(s,g.idx)).forEach(p=>d.addPage(p));out.push({name:`${base(f.name)}-pages-${g.label}.pdf`,blob:pdfBlob(await d.save())})}return out}},
+{id:'compress-pdf',t:'Compress PDF',d:'Shrink large, image-heavy PDFs to send by email or WhatsApp.',a:'PDF',b:'MIN',c:'#1a8a4a',acc:PDF,libs:['pdfjs','jspdf'],opts:[{id:'lv',l:'Compression',ch:[['m','Recommended'],['s','Strong (smallest file)'],['l','Light (best quality)']]}],note:'Pages are re-drawn as images, so text will no longer be selectable.',
+ async run(F,o,st){const[sc,q]={s:[1,.5],m:[1.4,.65],l:[2,.8]}[o.lv];const f=F[0];const d=await pdfDoc(f);const{jsPDF}=window.jspdf;let p;for(let i=1;i<=d.numPages;i++){st(`Compressing page ${i} of ${d.numPages}`);const pg=await d.getPage(i);const v=pg.getViewport({scale:1});const c=await render(pg,sc);const or=v.width>v.height?'l':'p';if(!p)p=new jsPDF({unit:'pt',format:[v.width,v.height],orientation:or});else p.addPage([v.width,v.height],or);p.addImage(c.toDataURL('image/jpeg',q),'JPEG',0,0,v.width,v.height)}const blob=p.output('blob');const pct=Math.round((1-blob.size/f.size)*100);return[{name:base(f.name)+'-compressed.pdf',blob,msg:pct>0?`Reduced by ${pct}% (${size(f.size)} → ${size(blob.size)})`:'This PDF is already well compressed; the new file is not smaller. Keep your original.'}]}},
+{id:'rotate-pdf',t:'Rotate PDF',d:'Rotate all pages of a PDF and save it.',a:'PDF',b:'↻',c:'#7b3fd1',acc:PDF,multi:1,libs:['pdflib'],opts:[{id:'ang',l:'Rotate by',ch:[['90','90° clockwise'],['180','180°'],['270','90° anticlockwise']]}],
+ async run(F,o,st){const{PDFDocument,degrees}=PDFLib;const out=[];for(const f of F){st('Rotating '+f.name);const d=await PDFDocument.load(await f.arrayBuffer(),{ignoreEncryption:true});d.getPages().forEach(p=>p.setRotation(degrees((p.getRotation().angle+ +o.ang)%360)));out.push({name:base(f.name)+'-rotated.pdf',blob:pdfBlob(await d.save())})}return out}},
+{id:'excel-to-pdf',t:'Excel to PDF',d:'Turn XLSX, XLS, ODS or CSV spreadsheets into a PDF.',a:'XLS',b:'PDF',c:'#1a8a4a',acc:'.xlsx,.xls,.ods,.csv',multi:1,libs:['xlsx','html2pdf'],
+ async run(F,o,st){const out=[];for(const f of F){st('Converting '+f.name);const wb=XLSX.read(await f.arrayBuffer(),{type:'array'});const html=wb.SheetNames.map((n,i)=>{const t=(XLSX.utils.sheet_to_html(wb.Sheets[n]).match(/<table[\s\S]*<\/table>/)||[''])[0];return`<h3 style="font:700 13pt Arial;${i?'page-break-before:always;':''}">${esc(n)}</h3>${t}`}).join('');out.push({name:base(f.name)+'.pdf',blob:await htmlToPdf(`${DOCCSS}<div style="font-family:Arial">${html}</div>`,'landscape')})}return out}},
+{id:'excel-converter',t:'Excel / CSV / JSON converter',d:'Convert between XLSX, XLS, ODS, CSV, JSON and HTML tables.',a:'XLS',b:'CSV',c:'#1a8a4a',acc:'.xlsx,.xls,.ods,.csv,.json',multi:1,libs:['xlsx'],opts:[{id:'to',l:'Convert to',ch:[['xlsx','Excel (.xlsx)'],['csv','CSV'],['json','JSON'],['ods','OpenDocument (.ods)'],['html','HTML table']]}],note:'Workbooks with several sheets give one CSV/JSON/HTML file per sheet.',
+ async run(F,o,st){const out=[];for(const f of F){st('Converting '+f.name);let wb;if(/\.json$/i.test(f.name)){const j=JSON.parse(await f.text());wb=XLSX.utils.book_new();XLSX.utils.book_append_sheet(wb,XLSX.utils.json_to_sheet(Array.isArray(j)?j:[j]),'Sheet1')}else wb=XLSX.read(await f.arrayBuffer(),{type:'array'});const t=o.to;if(t==='xlsx'||t==='ods'){out.push({name:base(f.name)+'.'+t,blob:new Blob([XLSX.write(wb,{bookType:t,type:'array'})],{type:'application/octet-stream'})});continue}for(const n of wb.SheetNames){const ws=wb.Sheets[n];const txt=t==='csv'?XLSX.utils.sheet_to_csv(ws):t==='json'?JSON.stringify(XLSX.utils.sheet_to_json(ws,{defval:''}),null,2):XLSX.utils.sheet_to_html(ws);out.push({name:base(f.name)+(wb.SheetNames.length>1?'-'+safe(n):'')+'.'+t,blob:new Blob([t==='csv'?'﻿'+txt:txt],{type:t==='json'?'application/json':t==='csv'?'text/csv':'text/html'})})}}return out}},
+{id:'image-converter',t:'Image converter',d:'Convert JPG ↔ PNG ↔ WEBP, and GIF or BMP to JPG or PNG.',a:'PNG',b:'JPG',c:'#e8a10c',acc:IMG,multi:1,libs:[],opts:[{id:'to',l:'Convert to',ch:[['jpg','JPG'],['png','PNG'],['webp','WEBP']]},{id:'q',l:'Quality (JPG / WEBP)',ch:[['0.92','High'],['0.8','Medium (smaller)'],['0.6','Low (smallest)']]}],
+ async run(F,o,st){const out=[];const mt={jpg:'image/jpeg',png:'image/png',webp:'image/webp'}[o.to];for(const f of F){st('Converting '+f.name);const c=imgCanvas(await loadImg(f),o.to==='jpg'?'#fff':null);const b=await toBlob(c,mt,+o.q);if(!b||b.type!==mt)throw new Error('Your browser cannot save '+o.to.toUpperCase()+'. Try JPG or PNG.');out.push({name:base(f.name)+'.'+o.to,blob:b})}return out}},
+{id:'pdf-to-text',t:'PDF to Text',d:'Copy all the text out of a PDF into a .txt file.',a:'PDF',b:'TXT',c:'#5d6170',acc:PDF,multi:1,libs:['pdfjs'],
+ async run(F,o,st){const out=[];for(const f of F){const P=await pdfText(f,st);out.push({name:base(f.name)+'.txt',blob:new Blob([P.map(L=>L.join('\n')).join('\n\n')],{type:'text/plain'})})}return out}},
+{id:'text-to-pdf',t:'Text to PDF',d:'Turn .txt notes, code or logs into a clean PDF.',a:'TXT',b:'PDF',c:'#5d6170',acc:'.txt,.md,.log,.csv',multi:1,libs:['jspdf'],note:'Best for English and other Latin-script text.',
+ async run(F,o,st){const out=[];const{jsPDF}=window.jspdf;for(const f of F){st('Converting '+f.name);const d=new jsPDF({unit:'pt',format:'a4'});d.setFont('helvetica');d.setFontSize(11);const W=d.internal.pageSize.getWidth(),H=d.internal.pageSize.getHeight(),m=50;let y=m;for(const l of d.splitTextToSize((await f.text()).replace(/\t/g,'    '),W-2*m)){if(y>H-m){d.addPage();y=m}d.text(l,m,y);y+=15}out.push({name:base(f.name)+'.pdf',blob:d.output('blob')})}return out}},
+{id:'html-to-pdf',t:'HTML to PDF',d:'Convert a saved web page or HTML file into a PDF.',a:'HTML',b:'PDF',c:'#c2410c',acc:'.html,.htm',multi:1,libs:['html2pdf'],note:'Scripts and online images in the HTML file are not loaded.',
+ async run(F,o,st){const out=[];for(const f of F){st('Converting '+f.name);const doc=new DOMParser().parseFromString(await f.text(),'text/html');doc.querySelectorAll('script,iframe,link').forEach(e=>e.remove());const css=[...doc.querySelectorAll('style')].map(s=>s.outerHTML).join('');out.push({name:base(f.name)+'.pdf',blob:await htmlToPdf(`${css}<div style="width:186mm">${doc.body.innerHTML}</div>`,'portrait')})}return out}}
+];
+
+// ---- grid & search
+$('grid').innerHTML=TOOLS.map(t=>`<button class="tc" data-id="${t.id}"><span class="ic" style="background:${t.c}">${t.a}<br>→ ${t.b}</span><span><b>${t.t}</b><small>${t.d}</small></span></button>`).join('');
+$('grid').onclick=e=>{const b=e.target.closest('.tc');if(b)location.hash=b.dataset.id};
+$('q').oninput=()=>{const q=$('q').value.toLowerCase().replace(/\s+/g,' ').trim();let n=0;for(const b of $('grid').children){const t=TOOLS.find(x=>x.id===b.dataset.id);const hay=(t.t+' '+t.d+' '+t.id.replace(/-/g,' ')).toLowerCase();const show=!q||q.split(' ').every(w=>hay.includes(w));b.hidden=!show;n+=show}$('none').hidden=n>0};
+
+// ---- workspace
+let tool=null,files=[],results=[];
+const st=(m,err)=>{$('st').textContent=m;$('st').className='st'+(err?' err':'')};
+function track(name,p){try{window.gtag&&gtag('event',name,p);window.fbq&&fbq('trackCustom',name,p)}catch(e){}}
+function open(id){tool=TOOLS.find(t=>t.id===id);if(!tool){$('work').hidden=true;return}
+  files=[];clearRes();st('');$('work').hidden=false;$('wt').textContent=tool.t;$('wd').textContent=tool.d;
+  $('fi').accept=tool.acc;$('fi').multiple=!!tool.multi;$('acc').textContent='Accepted: '+tool.acc.replace(/\./g,'').toUpperCase().split(',').join(', ')+(tool.multi?' · several files allowed':' · one file');
+  $('tn').textContent=tool.note||'';
+  $('opts').innerHTML=(tool.opts||[]).map(o=>o.ch?`<label>${o.l}<select id="o_${o.id}">${o.ch.map(([v,l])=>`<option value="${v}">${l}</option>`).join('')}</select></label>`:`<label>${o.l}<input id="o_${o.id}" placeholder="${o.ph||''}"></label>`).join('');
+  $('go').textContent=tool.t.startsWith('Merge')?'Merge PDFs':tool.t.startsWith('Split')?'Split PDF':tool.t.startsWith('Compress')?'Compress PDF':tool.t.startsWith('Rotate')?'Rotate PDF':'Convert';
+  document.title=tool.t+' – Free PDF Converter Tool';
+  renderFiles();need(tool.libs).catch(()=>{});$('work').scrollIntoView({behavior:'smooth'})}
+function clearRes(){results.forEach(r=>URL.revokeObjectURL(r.url));results=[];$('res').innerHTML='';$('zip').hidden=true}
+function okFile(f){return tool.acc.split(',').some(x=>f.name.toLowerCase().endsWith(x))}
+function addFiles(list){const all=[...list];const good=all.filter(okFile);if(good.length<all.length)st(`${all.length-good.length} file(s) skipped: this tool accepts ${tool.acc}`,1);else st('');files=tool.multi?files.concat(good):good.slice(0,1);clearRes();renderFiles()}
+function renderFiles(){$('fl').innerHTML=files.map((f,i)=>`<li><span>${esc(f.name)}</span><em>${size(f.size)}</em>${tool.multi&&i?`<button class="mini" data-up="${i}" aria-label="Move up">↑</button>`:''}<button class="mini" data-rm="${i}" aria-label="Remove">✕</button></li>`).join('');$('go').disabled=files.length<(tool.min||1);if(tool.min&&files.length===1)st('Add at least '+tool.min+' files to merge.')}
+$('fl').onclick=e=>{const u=e.target.dataset.up,r=e.target.dataset.rm;if(u){const i=+u;[files[i-1],files[i]]=[files[i],files[i-1]]}if(r!==undefined)files.splice(+r,1);renderFiles()};
+const drop=$('drop');
+drop.onclick=()=>$('fi').click();drop.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('fi').click()}};
+$('fi').onchange=()=>{addFiles($('fi').files);$('fi').value=''};
+['dragenter','dragover'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.add('on')}));
+['dragleave','drop'].forEach(ev=>drop.addEventListener(ev,e=>{e.preventDefault();drop.classList.remove('on')}));
+drop.addEventListener('drop',e=>addFiles(e.dataTransfer.files));
+$('go').onclick=async()=>{clearRes();$('go').disabled=true;const o={};(tool.opts||[]).forEach(x=>o[x.id]=$('o_'+x.id).value);
+  try{st('Loading converter…');await need(tool.libs);const out=await tool.run(files,o,m=>st(m));
+    results=out.map(r=>({...r,url:URL.createObjectURL(r.blob)}));
+    $('res').innerHTML=results.map(r=>`<li><span style="overflow:hidden;text-overflow:ellipsis">${esc(r.name)} <em style="color:var(--mute);font-style:normal">${size(r.blob.size)}</em></span><a href="${r.url}" download="${esc(r.name)}">Download</a></li>`).join('');
+    $('zip').hidden=results.length<2;st(results.find(r=>r.msg)?.msg||`Done! ${results.length} file${results.length>1?'s':''} ready.`);track('file_converted',{tool:tool.id,files:files.length})}
+  catch(e){console.error(e);st('Sorry, that did not work: '+(e.message||e)+(/password|encrypt/i.test(e.message||'')?' (password-protected PDFs are not supported)':''),1)}
+  $('go').disabled=files.length<(tool.min||1)};
+$('zip').onclick=async()=>{try{st('Building zip…');await need(['jszip']);const z=new JSZip();results.forEach(r=>z.file(r.name,r.blob));const b=await z.generateAsync({type:'blob'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=(tool.id)+'-files.zip';document.body.appendChild(a);a.click();a.remove();st('Zip downloaded.')}catch(e){st('Could not build the zip: '+e.message,1)}};
+const route=()=>{const h=location.hash.slice(1);if(TOOLS.some(t=>t.id===h))open(h)};
+addEventListener('hashchange',route);route();
+$('yr').textContent=new Date().getFullYear();
+}
+</script>
+</body>
+</html>
